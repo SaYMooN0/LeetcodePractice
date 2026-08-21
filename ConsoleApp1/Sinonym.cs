@@ -2,7 +2,7 @@ namespace ConsoleApp1;
 //https://coderun.yandex.ru/selections/backend-interview/problems/dictionary-synonyms/description
 public class Sinonym
 {
-    public static void Main(string[] args) {
+    public  void Main(string[] args) {
         Console.WriteLine(
             Enumerable
                 .Range(0, int.Parse(Console.ReadLine()))
