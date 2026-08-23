@@ -2,7 +2,7 @@ namespace ConsoleApp1;
 // https://coderun.yandex.ru/selections/backend-interview/problems/minimum-of-the-segment/description
 public class MinOnSpan
 {
-    public static void Main() {
+    public  void Main() {
         int k = int.Parse(Console.ReadLine().Split(" ")[1]);
 
         int[] a = Console.ReadLine()
